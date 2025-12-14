@@ -1,0 +1,72 @@
+<div class="uw-container">
+  <div class="uw-header">
+    <h2>Manage Underwriters</h2>
+  </div>
+
+  <div class="uw-card">
+    <!-- SEARCH BAR -->
+    <div class="uw-search-box">
+      <span class="uw-search-icon">🔍</span>
+      <input type="text" id="uwSearch" placeholder="Search by Underwriter ID" />
+    </div>
+
+    <!-- TABLE -->
+    <table class="uw-table">
+      <thead>
+        <tr>
+          <th>Underwriter ID</th>
+          <th>Name</th>
+          <th>DOB</th>
+          <th>Joining Date</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody id="uwTableBody"></tbody>
+    </table>
+  </div>
+
+  <!-- BACKDROP -->
+  <div id="modalBackdrop" class="modal-backdrop hidden"></div>
+
+  <!-- UPDATE PROFILE MODAL -->
+  <div id="updateModal" class="modal hidden">
+    <h3>Update Underwriter</h3>
+
+    <div class="modal-body">
+      <label>Name</label>
+      <input type="text" id="updName" />
+
+      <label>Old Password</label>
+      <input type="password" id="oldPassword" />
+
+      <label>New Password</label>
+      <input type="password" id="newPassword" />
+    </div>
+
+    <div class="modal-actions">
+      <button id="cancelModal">Cancel</button>
+      <button id="saveModal">Update</button>
+    </div>
+  </div>
+
+  <!-- DELETE MODAL -->
+  <div id="deleteBackdrop" class="modal-backdrop hidden"></div>
+
+  <div id="deleteModal" class="modal hidden">
+    <h3>Delete Underwriter</h3>
+
+    <div class="modal-body">
+      <p style="font-size: 15px; color: #333">
+        Are you sure you want to delete the underwriter?
+      </p>
+    </div>
+
+    <div class="modal-actions">
+      <button id="cancelDelete">Cancel</button>
+      <button id="confirmDelete" style="background: #c62828; color: white">
+        Delete
+      </button>
+    </div>
+  </div>
+</div>

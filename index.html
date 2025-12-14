@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Protect Vehicle - Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- LEFT PANEL -->
+      <div class="left-pane"></div>
+
+      <!-- RIGHT PANEL -->
+      <div class="right-pane">
+        <div class="login-card">
+          <div class="role-switch">
+            <div class="option admin-option active">Admin</div>
+            <div class="option under-option">Underwriter</div>
+            <div class="slider"></div>
+          </div>
+
+          <form class="auth-form" id="loginForm">
+            <div class="input-group">
+              <input type="text" id="userid" required placeholder=" " />
+              <label for="userid">User ID</label>
+            </div>
+
+            <div class="input-group">
+              <input type="password" id="password" required placeholder=" " />
+              <label for="password">Password</label>
+            </div>
+
+            <a href="#" class="forgot-link">Forgot Password?</a>
+
+            <button type="submit" class="login-btn">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

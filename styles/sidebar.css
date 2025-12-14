@@ -1,0 +1,90 @@
+/* MAIN SIDEBAR */
+.sidebar {
+    width: 500px;            /* Your chosen width */
+    height: 100vh;
+    background: #fff;
+    border-right: 1px solid #E5E5E5;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    transition: width 0.3s ease; /* For collapse animation */
+}
+
+/* COLLAPSED MODE */
+.sidebar.collapsed {
+    width: 110px !important;   /* Wide enough for big icons (4rem) */
+}
+
+
+
+/* Hide brand text when collapsed */
+.sidebar.collapsed h2.brand-text {
+    display: none;
+}
+
+/* LOGO ROW */
+.logo {
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+.hamburger {
+    font-size: 40px;       /* Larger for your big UI scale */
+    cursor: pointer;
+    font-weight: bold;
+    user-select: none;
+}
+
+.brand-text {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #0A2342;
+}
+
+/* MENU STYLING */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 18px;
+    border-radius: 10px;
+    font-size: 4rem;   /* Your size */
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.menu-item:hover {
+    background: #F3F7FF;
+}
+
+.menu-item.active {
+    background: #E8F0FF;
+    font-weight: 600;
+    color: #0A2342;
+}
+
+.icon {
+    font-size: 4rem;
+}
+.menu-item {
+    text-decoration: none;   /* REMOVE UNDERLINE */
+    color: inherit;          /* Keep text color same */
+}
+.menu-item .label {
+    text-decoration: none;   /* Extra safety */
+}
+.menu-item:hover,
+.menu-item:active,
+.menu-item:focus {
+    text-decoration: none;
+}

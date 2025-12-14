@@ -1,0 +1,200 @@
+/* RESET & VARIABLES */
+:root {
+    --primary-blue: #0A2342;
+    --accent-gold: #C5A059;
+    --white: #ffffff;
+    --gray-bg: #F5F6F7;
+    --text-dark: #333;
+    --text-light: #666;
+    --font-main: "Inter", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* MAIN LAYOUT */
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+
+/* LEFT PANEL */
+.left-pane {
+    width: 72%;
+    background-image: url("cover.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.brand-overlay {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.1));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: var(--white);
+    transform: scale(1.2);
+}
+
+/* RIGHT PANEL */
+.right-pane {
+    width: 28%;
+    height: 100vh;
+    background: var(--gray-bg);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* LOGIN CARD */
+.login-card {
+    width: 85%;
+    height: 85vh;
+    max-height: 950px;
+    min-height: 700px;
+
+    background: var(--white);
+    border-radius: 20px;
+    padding: 2.5rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    box-shadow: 0 20px 40px -5px rgba(0,0,0,0.1);
+}
+
+/* -------- TOGGLE -------- */
+.role-switch {
+    width: 100%;
+    height: 100px;               /* updated for 3rem text */
+    background: #F0F2F5;
+    border-radius: 60px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    position: relative;
+   
+}
+
+.option {
+    flex: 1;
+    text-align: center;
+    font-size: 3rem;            /* UPDATED */
+    font-weight: 600;
+    z-index: 2;
+    cursor: pointer;
+    color: var(--text-light);
+}
+
+.option.active {
+    color: white;
+}
+
+.slider {
+    position: absolute;
+    width: calc(50% - 8px);
+    height: calc(100% - 16px);
+    background: var(--accent-gold);
+    border-radius: 60px;
+    left: 8px;
+    top: 8px;
+    transition: transform 0.3s;
+}
+
+/* Slider animation logic */
+.admin-option.active ~ .slider { transform: translateX(0%); }
+.under-option.active ~ .slider { transform: translateX(100%); }
+
+/* -------- FORM -------- */
+.auth-form {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 4rem;
+    margin-top: 3rem;
+}
+
+/* INPUTS */
+.input-group {
+    position: relative;
+    width: 100%;
+    
+}
+
+.input-group input {
+    width: 100%;
+    padding: 30px 25px;
+    font-size: 3rem;              /* UPDATED */
+    border: 2px solid #E0E0E0;
+    border-radius: 16px;
+    background: transparent;
+}
+
+.input-group label {
+    position: absolute;
+    top: 28px;
+    left: 25px;
+    font-size: 3rem;              /* UPDATED */
+    background: white;
+    padding: 0 8px;
+    color: #888;
+}
+
+/* Float animation */
+.input-group input:focus ~ label,
+.input-group input:not(:placeholder-shown) ~ label {
+    top: -15px;
+    font-size: 1.5rem;
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+/* FORGOT PASSWORD */
+.forgot-link {
+    text-align: right;
+    font-size: 3rem;              /* UPDATED */
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 4rem;
+
+}
+
+/* -------- BUTTON -------- */
+.login-btn {
+    width: 100%;
+    padding: 30px;                /* Bigger for big text */
+    font-size: 3rem;              /* UPDATED */
+    border-radius: 18px;
+    background: var(--primary-blue);
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    border: none;
+}
+
+.login-btn:hover {
+    background: #0d2d55;
+    transform: translateY(-1px);
+}

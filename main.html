@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Protect Dashboard</title>
+
+    <link rel="stylesheet" href="styles/layout.css" />
+    <link rel="stylesheet" href="styles/sidebar.css" />
+    <link rel="stylesheet" href="styles/manage-underwriter.css" />
+    <link rel="stylesheet" href="styles/new-policy.css" />
+  </head>
+
+  <body>
+    <div class="main-container">
+      <!-- LEFT SIDEBAR -->
+      <div id="sidebar-frame"></div>
+
+      <!-- MAIN CONTENT WILL LOAD HERE -->
+      <div class="content-area" id="content-area">
+        <!-- <h2>Welcome Admin</h2> -->
+      </div>
+    </div>
+
+    <!-- LOAD SIDEBAR -->
+    <script>
+      fetch("sidebar.html")
+        .then((res) => res.text())
+        .then((html) => {
+          document.getElementById("sidebar-frame").innerHTML = html;
+
+          const role = localStorage.getItem("role");
+
+          document.querySelectorAll(".menu-item").forEach((item) => {
+            const page = item.dataset.page;
+
+            // 👤 ADMIN → hide New Policy
+            if (role === "admin" && page === "new-policy.html") {
+              item.style.display = "none";
+            }
+
+            // 👤 UNDERWRITER → show ONLY New Policy
+            if (role === "underwriter" && page !== "new-policy.html") {
+              item.style.display = "none";
+            }
+          });
+        });
+    </script>
+
+    <!-- GLOBAL APP JS -->
+    <script src="Scripts/app.js"></script>
+    <script src="Scripts/new-policy.js"></script>
+    <script src="Scripts/sidebar.js"></script>
+  </body>
+</html>

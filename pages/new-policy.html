@@ -1,0 +1,129 @@
+<div class="policy-container">
+  <h2 class="policy-title">Create Underwriter Policy</h2>
+
+  <!-- STEP PROGRESS BAR -->
+  <div class="stepper">
+    <div class="step active">
+      <span>1. Vehicle Details</span>
+    </div>
+    <div class="step">
+      <span>2. Customer Details</span>
+    </div>
+    <div class="step">
+      <span>3. Policy & Payment</span>
+    </div>
+  </div>
+
+  <!-- ================= STEP 1 ================= -->
+  <div class="policy-card">
+    <h3 class="section-title">Step 1: Vehicle Information</h3>
+
+    <div class="form-grid">
+      <div class="input-group">
+        <label>Vehicle No</label>
+        <input type="text" placeholder="Vehicle No" name="vehicleNo" />
+      </div>
+
+      <div class="input-group">
+        <label>Vehicle Type</label>
+        <select name="vehicleType">
+          <option value="">Select</option>
+          <option>2-Wheeler</option>
+          <option>4-Wheeler</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Engine No</label>
+        <input type="text" placeholder="Engine No" name="engineNo" />
+      </div>
+
+      <div class="input-group">
+        <label>Chassis No</label>
+        <input type="text" placeholder="Chassis No" name="chassisNo" />
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="next-btn">Next</button>
+    </div>
+  </div>
+
+  <!-- ================= STEP 2 ================= -->
+  <div class="policy-card">
+    <h3 class="section-title">Step 2: Customer Information</h3>
+
+    <div class="form-grid">
+      <div class="input-group">
+        <label>Customer Name</label>
+        <input type="text" placeholder="Customer Name" name="customerName" />
+      </div>
+
+      <div class="input-group">
+        <label>Mobile Number</label>
+        <input type="text" placeholder="Mobile Number" name="mobile" />
+      </div>
+
+      <div class="input-group">
+        <label>Email ID</label>
+        <input type="email" placeholder="Email ID" name="email" />
+      </div>
+
+      <div class="input-group">
+        <label>Address</label>
+        <input type="text" placeholder="Address" name="address" />
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="back-btn">Back</button>
+      <button type="button" class="next-btn">Next</button>
+    </div>
+  </div>
+
+  <!-- ================= STEP 3 ================= -->
+  <div class="policy-card">
+    <h3 class="section-title">Step 3: Policy & Payment</h3>
+
+    <div class="form-grid">
+      <div class="input-group">
+        <label>Policy Type</label>
+        <select name="policyType">
+          <option value="">Select</option>
+          <option>Comprehensive</option>
+          <option>Third Party</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Policy Duration</label>
+        <select name="policyDuration">
+          <option value="">Select</option>
+          <option>1 Year</option>
+          <option>2 Years</option>
+          <option>3 Years</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Premium Amount</label>
+        <input type="text" placeholder="Premium Amount" name="premium" />
+      </div>
+
+      <div class="input-group">
+        <label>Payment Mode</label>
+        <select name="paymentMode">
+          <option value="">Select</option>
+          <option>UPI</option>
+          <option>Card</option>
+          <option>Net Banking</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button type="button" class="back-btn">Back</button>
+      <button class="next-btn">Generate Policy</button>
+    </div>
+  </div>
+</div>
